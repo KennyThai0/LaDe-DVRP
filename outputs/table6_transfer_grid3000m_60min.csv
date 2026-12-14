@@ -1,0 +1,8 @@
+model,Chongqing,Jilin,Yantai
+HA,0.6386,0.5851,0.5188
+LightGBM,0.5652,0.5414,0.4977
+LightGBM-transfer,0.5669,0.5563,0.5085
+STGNN-NB#0,0.5617,0.537,0.4956
+STGNN-NB-transfer,0.5636,0.5644,0.5015
+Transfer gap LightGBM (%),0.2856,2.7516,2.174
+Transfer gap STGNN-NB (%),0.3369,5.1059,1.192

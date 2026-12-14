@@ -1,0 +1,6 @@
+A,B,Δ_ratio_of_means%,p_wilcoxon,n,p_holm
+NB_th0.05_w30,slack_b10,4.5225,0.0,79,0.0
+oracle_th0.05_w30,NB_th0.05_w30,-1.242,0.03,79,0.03
+oracle_th0.05_w30,slack_b10,3.2243,0.0,79,0.0
+NB_th0.2_w5,oracle_th0.2_w5,-5.9807,0.0,79,0.0
+slack_b10,drive-first,-13.8913,0.0,79,0.0

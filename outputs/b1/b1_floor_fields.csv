@@ -1,0 +1,16 @@
+city,field,pairs,share_0,"share_(0,5)",share_<5,p01,median,gps_equals_pickup,seconds_zero
+Shanghai,pickup_time,733788,0.0,0.0,0.0,5.0,9.0,,1.0
+Shanghai,pickup_gps_time,526724,0.0033,0.0066,0.01,5.0,9.0,0.5665,
+Shanghai,accept_time,966014,0.0791,0.3734,0.4526,0.0,5.0,,
+Hangzhou,pickup_time,988547,0.0,0.0,0.0,5.0,9.0,,1.0
+Hangzhou,pickup_gps_time,677816,0.0042,0.0087,0.0129,4.0,9.0,0.5196,
+Hangzhou,accept_time,1346860,0.0784,0.3742,0.4526,0.0,5.0,,
+Chongqing,pickup_time,634832,0.0,0.0,0.0,5.0,11.0,,1.0
+Chongqing,pickup_gps_time,467185,0.0039,0.0077,0.0117,4.0,11.0,0.5623,
+Chongqing,accept_time,743936,0.0627,0.3238,0.3865,0.0,7.0,,
+Yantai,pickup_time,686338,0.0,0.0,0.0,5.0,10.0,,1.0
+Yantai,pickup_gps_time,546170,0.003,0.0068,0.0098,5.0,10.0,0.6396,
+Yantai,accept_time,796101,0.0716,0.3552,0.4267,0.0,6.0,,
+Jilin,pickup_time,136282,0.0,0.0,0.0,5.0,10.0,,1.0
+Jilin,pickup_gps_time,117116,0.0012,0.0038,0.005,5.0,10.0,0.6823,
+Jilin,accept_time,160335,0.0757,0.3589,0.4346,0.0,6.0,,

@@ -1,0 +1,6 @@
+city,spearman_rho,p,n_configs,min_density_skill≥0.10,max_skill,density_at_max
+Chongqing,0.976,0.0,8,2.593,0.165,16.978
+Hangzhou,1.0,0.0,8,1.449,0.416,30.828
+Jilin,0.976,0.0,8,,0.09,7.753
+Shanghai,1.0,0.0,8,1.521,0.402,21.736
+Yantai,0.857,0.007,8,8.343,0.119,8.343

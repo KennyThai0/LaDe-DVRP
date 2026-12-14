@@ -1,0 +1,3 @@
+size_class,n,n_req,HGS_improve_mean,HGS_improve_max,gap_drive-first_short_%,gap_drive-first_long_%,gap_wait-slack_short_%,gap_wait-slack_long_%,gap_wait-NB_short_%,gap_wait-NB_long_%
+L,20,703.8,11.19,20.17,81.84,104.84,62.25,82.93,66.69,87.82
+M,20,252.05,3.61,10.52,79.84,87.0,55.19,61.4,64.79,71.43

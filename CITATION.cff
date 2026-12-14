@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use LaDe-DVRP, please cite the paper and the LaDe dataset."
+title: "LaDe-DVRP: a real-world benchmark for dynamic pick-up routing"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"        # TODO: date of the GitHub release
+authors:                            # TODO: replace with the real authors
+  - family-names: "TODO"
+    given-names: "TODO"
+    affiliation: "TODO"
+repository-code: "https://github.com/KennyThai0/LaDe-DVRP"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.TODO"    # TODO: DOI of the Zenodo dataset record
+    description: "LaDe-DVRP instances"
+references:
+  - type: conference-paper
+    title: "LaDe: The First Comprehensive Last-mile Express Dataset from Industry"
+    authors:
+      - family-names: "Wu"
+        given-names: "Lixia"
+      - name: "et al."
+    year: 2024
+    collection-title: "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+    doi: "10.1145/3637528.3671548"

@@ -1,0 +1,81 @@
+city,model,CRPS,PIT_ECE,Cov80_rand,MAE,Skill_vs_HA,Skill_vs_HA-7d,subset
+Chongqing,HA,0.6386,0.045,0.7573,0.9308,0.0,-0.0395,all
+Chongqing,HA-7d,0.6143,0.0378,0.7644,0.8948,0.038,0.0,all
+Chongqing,HA-4w,0.6654,0.0589,0.7418,0.9491,-0.042,-0.0832,all
+Chongqing,LightGBM (NB04),0.5652,0.0138,0.7886,0.8426,0.1149,0.0799,all
+Chongqing,LightGBM-tuned,0.5663,0.0142,0.788,0.8436,0.1132,0.0782,all
+Chongqing,LightGBM-off,0.5765,0.0235,0.7785,0.8513,0.0973,0.0616,all
+Chongqing,LightGBM-off-NB,0.5752,0.0077,0.7938,0.8513,0.0992,0.0636,all
+Chongqing,NB-Nowcast (5 seeds),0.5629,0.0073,0.7982,0.8289,0.1186,0.0837,all
+Hangzhou,HA,1.0755,0.0893,0.7107,1.4481,0.0,-0.3445,all
+Hangzhou,HA-7d,0.7999,0.0411,0.7591,1.1541,0.2562,0.0,all
+Hangzhou,HA-4w,0.8653,0.0703,0.7297,1.224,0.1955,-0.0817,all
+Hangzhou,LightGBM (NB04),0.8084,0.032,0.768,1.1662,0.2484,-0.0106,all
+Hangzhou,LightGBM-tuned,0.8053,0.032,0.768,1.162,0.2512,-0.0068,all
+Hangzhou,LightGBM-off,0.9049,0.0509,0.7491,1.268,0.1586,-0.1313,all
+Hangzhou,LightGBM-off-NB,0.8946,0.0314,0.7747,1.268,0.1682,-0.1184,all
+Hangzhou,NB-Nowcast (5 seeds),0.7997,0.033,0.7846,1.1375,0.2564,0.0002,all
+Jilin,HA,0.5851,0.0385,0.7652,0.8434,0.0,-0.0549,all
+Jilin,HA-7d,0.5546,0.028,0.7724,0.8105,0.0521,0.0,all
+Jilin,HA-4w,0.5888,0.0478,0.7539,0.8543,-0.0063,-0.0615,all
+Jilin,LightGBM (NB04),0.5414,0.022,0.7933,0.8143,0.0747,0.0239,all
+Jilin,LightGBM-tuned,0.541,0.0226,0.7944,0.8146,0.0754,0.0246,all
+Jilin,LightGBM-off,0.5468,0.0207,0.7845,0.8124,0.0654,0.0141,all
+Jilin,LightGBM-off-NB,0.5461,0.0153,0.7933,0.8124,0.0667,0.0155,all
+Jilin,NB-Nowcast (5 seeds),0.5382,0.0151,0.8023,0.7973,0.0802,0.0297,all
+Shanghai,HA,1.1015,0.1105,0.6901,1.4851,0.0,-0.1884,all
+Shanghai,HA-7d,0.9269,0.0652,0.7367,1.3028,0.1585,0.0,all
+Shanghai,HA-4w,0.9997,0.0875,0.7125,1.3889,0.0924,-0.0786,all
+Shanghai,LightGBM (NB04),0.7999,0.0362,0.7661,1.1648,0.2739,0.1371,all
+Shanghai,LightGBM-tuned,0.8013,0.0377,0.7649,1.1668,0.2726,0.1355,all
+Shanghai,LightGBM-off,0.8587,0.0533,0.7478,1.232,0.2205,0.0736,all
+Shanghai,LightGBM-off-NB,0.8497,0.0314,0.7686,1.232,0.2286,0.0833,all
+Shanghai,NB-Nowcast (5 seeds),0.7873,0.0255,0.7805,1.1255,0.2853,0.1506,all
+Yantai,HA,0.5188,0.0207,0.7793,0.7656,0.0,0.0037,all
+Yantai,HA-7d,0.5207,0.0256,0.7745,0.7651,-0.0037,0.0,all
+Yantai,HA-4w,0.564,0.051,0.749,0.8056,-0.0871,-0.0831,all
+Yantai,LightGBM (NB04),0.4977,0.0218,0.799,0.7561,0.0407,0.0442,all
+Yantai,LightGBM-tuned,0.4984,0.02,0.7981,0.7561,0.0393,0.0429,all
+Yantai,LightGBM-off,0.5024,0.0148,0.7902,0.7524,0.0315,0.0351,all
+Yantai,LightGBM-off-NB,0.5012,0.0112,0.802,0.7524,0.0339,0.0375,all
+Yantai,NB-Nowcast (5 seeds),0.4974,0.0095,0.8032,0.7437,0.0413,0.0449,all
+Chongqing,HA,0.6285,0.0403,0.7622,0.9179,0.0,-0.0321,no holidays
+Chongqing,HA-7d,0.609,0.0343,0.7668,0.8882,0.0311,0.0,no holidays
+Chongqing,HA-4w,0.6548,0.0543,0.7466,0.9359,-0.0418,-0.0752,no holidays
+Chongqing,LightGBM (NB04),0.5558,0.0118,0.793,0.831,0.1158,0.0874,no holidays
+Chongqing,LightGBM-tuned,0.5562,0.0113,0.7927,0.8314,0.115,0.0866,no holidays
+Chongqing,LightGBM-off,0.5664,0.02,0.7834,0.8394,0.0988,0.0699,no holidays
+Chongqing,LightGBM-off-NB,0.5656,0.0059,0.7986,0.8394,0.1001,0.0712,no holidays
+Chongqing,NB-Nowcast (5 seeds),0.5551,0.0082,0.7995,0.8187,0.1168,0.0884,no holidays
+Hangzhou,HA,1.0734,0.0909,0.7091,1.4443,0.0,-0.3459,no holidays
+Hangzhou,HA-7d,0.7975,0.0411,0.7602,1.154,0.257,0.0,no holidays
+Hangzhou,HA-4w,0.846,0.0673,0.7327,1.1986,0.2119,-0.0607,no holidays
+Hangzhou,LightGBM (NB04),0.8064,0.0314,0.7686,1.1648,0.2487,-0.0111,no holidays
+Hangzhou,LightGBM-tuned,0.8021,0.031,0.769,1.1592,0.2527,-0.0057,no holidays
+Hangzhou,LightGBM-off,0.9127,0.0529,0.7471,1.2764,0.1497,-0.1444,no holidays
+Hangzhou,LightGBM-off-NB,0.9027,0.0319,0.7733,1.2764,0.159,-0.1319,no holidays
+Hangzhou,NB-Nowcast (5 seeds),0.796,0.0311,0.7856,1.1334,0.2584,0.002,no holidays
+Jilin,HA,0.5737,0.0349,0.7719,0.8297,0.0,-0.0444,no holidays
+Jilin,HA-7d,0.5494,0.0248,0.7782,0.8072,0.0425,0.0,no holidays
+Jilin,HA-4w,0.5791,0.0451,0.7617,0.8405,-0.0094,-0.0542,no holidays
+Jilin,LightGBM (NB04),0.5357,0.0266,0.8001,0.8115,0.0663,0.0249,no holidays
+Jilin,LightGBM-tuned,0.5358,0.0275,0.8016,0.8123,0.0662,0.0247,no holidays
+Jilin,LightGBM-off,0.5412,0.0185,0.7908,0.8098,0.0567,0.0149,no holidays
+Jilin,LightGBM-off-NB,0.5404,0.0155,0.7993,0.8098,0.0581,0.0163,no holidays
+Jilin,NB-Nowcast (5 seeds),0.5349,0.0196,0.8038,0.7976,0.0678,0.0264,no holidays
+Shanghai,HA,1.083,0.1147,0.6886,1.4653,0.0,-0.1581,no holidays
+Shanghai,HA-7d,0.9351,0.0687,0.7319,1.3137,0.1365,0.0,no holidays
+Shanghai,HA-4w,0.9838,0.0874,0.7126,1.3683,0.0916,-0.052,no holidays
+Shanghai,LightGBM (NB04),0.7752,0.036,0.7671,1.1371,0.2842,0.171,no holidays
+Shanghai,LightGBM-tuned,0.7773,0.0381,0.7661,1.1402,0.2822,0.1688,no holidays
+Shanghai,LightGBM-off,0.8345,0.054,0.7472,1.2067,0.2294,0.1076,no holidays
+Shanghai,LightGBM-off-NB,0.8267,0.0314,0.769,1.2067,0.2366,0.116,no holidays
+Shanghai,NB-Nowcast (5 seeds),0.7672,0.0219,0.7822,1.0987,0.2916,0.1796,no holidays
+Yantai,HA,0.5105,0.0193,0.7807,0.7544,0.0,0.0059,no holidays
+Yantai,HA-7d,0.5135,0.0253,0.777,0.7583,-0.0059,0.0,no holidays
+Yantai,HA-4w,0.5538,0.0468,0.7532,0.7934,-0.0849,-0.0785,no holidays
+Yantai,LightGBM (NB04),0.4956,0.0251,0.799,0.7551,0.0291,0.0348,no holidays
+Yantai,LightGBM-tuned,0.4961,0.0237,0.7981,0.755,0.028,0.0338,no holidays
+Yantai,LightGBM-off,0.4996,0.0172,0.7902,0.7509,0.0212,0.027,no holidays
+Yantai,LightGBM-off-NB,0.4985,0.0145,0.802,0.7509,0.0234,0.0292,no holidays
+Yantai,NB-Nowcast (5 seeds),0.4957,0.0134,0.8051,0.7437,0.0288,0.0346,no holidays

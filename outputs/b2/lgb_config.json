@@ -1,0 +1,19 @@
+{
+  "best_params": {
+    "LightGBM-tuned": {
+      "num_leaves": 127,
+      "min_data_in_leaf": 500
+    },
+    "LightGBM-off": {
+      "num_leaves": 127,
+      "min_data_in_leaf": 100
+    }
+  },
+  "r_city": {
+    "Chongqing": 22.206583354040077,
+    "Hangzhou": 19.17692013371753,
+    "Jilin": 43.59919803044659,
+    "Shanghai": 26.45984984299783,
+    "Yantai": 27.077761405195012
+  }
+}

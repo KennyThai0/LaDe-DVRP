@@ -1,0 +1,9 @@
+rule,removed,remaining,removed_%
+R1 trùng order_id,0,6136147,0.0
+R2 thiếu mốc thời gian chính,0,6136147,0.0
+R3 TW không hợp lệ (end ≤ start),0,6136147,0.0
+R4 lấy hàng trước khi nhận đơn,0,6136147,0.0
+R5 thời gian chờ > 24h,185313,5950834,3.02
+R6 nhận đơn sau khi TW kết thúc,258,5950576,0.0
+R7 toạ độ ngoài Trung Quốc,0,5950576,0.0
+R8 bấm hàng loạt nhiều AOI cùng phút,0,5950576,0.0

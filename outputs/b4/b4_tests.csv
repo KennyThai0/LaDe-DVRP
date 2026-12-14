@@ -1,0 +1,5 @@
+A,B,Δ_ratio_of_means%,p,n,p_holm
+RH-HGS+slack,wait-slack,-17.6595,0.0,134,0.0
+RH-HGS,drive-first,-10.574,0.0,134,0.0
+RH-HGS+slack,offline-ins,-22.0599,0.0,134,0.0
+offline-HGS (best),RH-HGS+slack,-26.8555,0.0,134,0.0
